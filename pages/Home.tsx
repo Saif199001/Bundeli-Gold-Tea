@@ -148,7 +148,7 @@ const Home = () => {
               price="Available in 250g, 500g"
             />
             <ProductPreview 
-              image={IMAGES.PRODUCT_GOLD_DUST}
+              image={IMAGES.PRODUCT_CTC_GOLD}
               title="Rich CTC Leaf"
               category="Wholesale"
               price="Bulk Packs (5kg+)"

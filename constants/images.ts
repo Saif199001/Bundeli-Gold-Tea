@@ -19,7 +19,7 @@ export const IMAGES = {
   // About Page
   ABOUT_GARDEN: "/images/tra garden.jpg",
   ABOUT_PROCESSING: "/images/plucking.jpg",
-  OWNER_IMAGE: "/assets/images/owner.jpeg",
+  OWNER_IMAGE: "/images/owner.jpeg",
   
   // Product Categories
   PRODUCT_PREMIUM_CTC: "/images/ctc.jpeg",
