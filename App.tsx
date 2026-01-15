@@ -285,15 +285,15 @@ const Footer = () => {
             <ul className="space-y-4">
               <li className="flex items-start space-x-3 group">
                 <MapPin className="text-gold mt-1 flex-shrink-0" size={18} />
-                <span className="text-gray-300 text-sm">Plot No. 45, Industrial Area, Bundelkhand Region, Madhya Pradesh, India</span>
+                <span className="text-gray-300 text-sm">Bhagatnagar Colony,near Vaishali Avenue,Tikamgarh (M.P.) – 472001</span>
               </li>
               <li className="flex items-center space-x-3 group">
                 <Phone className="text-gold flex-shrink-0" size={18} />
-                <span className="text-gray-300 text-sm">+91 98765 43210</span>
+                <span className="text-gray-300 text-sm">+91 9315060911</span>
               </li>
               <li className="flex items-center space-x-3 group">
                 <Mail className="text-gold flex-shrink-0" size={18} />
-                <span className="text-gray-300 text-sm">contact@bundeligold.com</span>
+                <span className="text-gray-300 text-sm">bundeligoldtea@gmail.com</span>
               </li>
             </ul>
           </div>
@@ -328,7 +328,7 @@ const Footer = () => {
 
 const WhatsAppButton = () => (
   <a 
-    href="https://wa.me/919876543210" 
+    href="https://wa.me/919315060911" 
     target="_blank" 
     rel="noopener noreferrer"
     className="fixed bottom-6 right-6 z-40 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform flex items-center justify-center"

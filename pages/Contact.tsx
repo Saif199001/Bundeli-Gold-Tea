@@ -27,7 +27,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="text-xs font-bold text-gray-400 uppercase tracking-widest mb-1">Call Us Directly</p>
-                    <p className="text-lg font-bold text-royal-green">+91 98765 43210</p>
+                    <p className="text-lg font-bold text-royal-green">+91 9315060911</p>
                     <p className="text-sm text-gray-500">Mon-Sat, 9am-7pm IST</p>
                   </div>
                 </div>
@@ -38,7 +38,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="text-xs font-bold text-gray-400 uppercase tracking-widest mb-1">Email Support</p>
-                    <p className="text-lg font-bold text-royal-green">sales@bundeligold.com</p>
+                    <p className="text-lg font-bold text-royal-green">bundeligoldtea@gmail.com</p>
                     <p className="text-sm text-gray-500">Typically replies in 24h</p>
                   </div>
                 </div>
@@ -49,7 +49,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="text-xs font-bold text-gray-400 uppercase tracking-widest mb-1">Our Office</p>
-                    <p className="text-sm font-bold text-royal-green leading-relaxed">Plot No. 45, Industrial Area, Bundelkhand Region, Madhya Pradesh, India</p>
+                    <p className="text-sm font-bold text-royal-green leading-relaxed">Bhagatnagar Colony,near Vaishali Avenue,Tikamgarh (M.P.) – 472001</p>
                   </div>
                 </div>
               </div>
@@ -72,7 +72,7 @@ const Contact = () => {
                 <span>Quick Support</span>
               </div>
               <p className="text-gray-600 text-sm mb-6">Need a faster response? Chat with our team on WhatsApp for real-time assistance.</p>
-              <a href="https://wa.me/919876543210" className="w-full bg-[#25D366] text-white py-3 rounded-xl font-bold flex items-center justify-center hover:opacity-90 transition-all">
+              <a href="https://wa.me/919315060911" className="w-full bg-[#25D366] text-white py-3 rounded-xl font-bold flex items-center justify-center hover:opacity-90 transition-all">
                 <MessageCircle className="mr-2" /> Message on WhatsApp
               </a>
             </div>
